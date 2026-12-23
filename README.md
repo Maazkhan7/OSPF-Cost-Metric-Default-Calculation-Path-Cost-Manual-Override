@@ -24,6 +24,8 @@ Unlike RIP's simple hop count, OSPF uses **Cost** as its metric — a value deri
 
 ## 🗺️ Network Topology
 
+![Network topology](images/topology.png)
+
 ```
 L1: 10.1.1.1/32           L1: 20.1.1.1/32           L1: 30.1.1.1/32
 
@@ -177,6 +179,30 @@ O    20.1.1.1/32   [110/101] via 1.1.1.2, 00:00:02, Serial0/0/0
 - Cisco Packet Tracer
 - Cisco IOS (OSPF)
 - `show ip ospf interface`, `show ip route`, `ip ospf cost`
+
+---
+
+## 📸 Screenshots
+
+**R1 configuration**
+
+![R1 configuration](images/01-r1-configuration.png)
+
+**R2 configuration**
+
+![R2 configuration](images/02-r2-configuration.png)
+
+**R1 OSPF interface**
+
+![R1 OSPF interface](images/03-r1-ospf-interface.png)
+
+**R1 IP route**
+
+![R1 IP route](images/04-r1-ip-route.png)
+
+**R1 IP route**
+
+![R1 IP route](images/05-r1-ip-route.png)
 
 ---
 
